@@ -1,5 +1,10 @@
 # 改动日志
 
+## 0.11.0 (2026-12-16)
+
+- feat: 同步最新的 schema 文件，支持 uni-app x 的 `vapor-default-script-lang` 配置
+- docs: 更新 uni-app x 说明
+
 ## 0.10.0 (2026-10-29)
 
 - docs: 更新文档
