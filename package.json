@@ -2,7 +2,7 @@
   "name": "uni-app-schemas-vscode",
   "displayName": "uni-app-schemas",
   "version": "0.10.0",
-  "description": "校验 uni-app 中的 androidPrivacy.json、pages.json 和 manifest.json 格式",
+  "description": "校验 uni-app 和 uni-app x 中的 androidPrivacy.json、pages.json 和 manifest.json 格式",
   "categories": [
     "Other"
   ],
@@ -65,28 +65,16 @@
     ]
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.4",
-    "@uni-helper/manifest-json-schema": "^0.6.1",
-    "@uni-helper/pages-json-schema": "^0.6.0",
+    "@biomejs/biome": "^2.6.11",
+    "@uni-helper/manifest-json-schema": "^0.8.0",
+    "@uni-helper/pages-json-schema": "^0.7.0",
     "bumpp": "^12.3.0",
-    "concurrently": "^10.0.6",
-    "ultracite": "^8.1.0"
+    "concurrently": "^10.1.0",
+    "ultracite": "^8.3.2"
   },
-  "packageManager": "npm@12.2.1",
+  "packageManager": "npm@12.2.3",
   "engines": {
     "vscode": "^1.40.0"
-  },
-  "devEngines": {
-    "runtime": {
-      "name": "node",
-      "version": "26",
-      "onFail": "warn"
-    },
-    "packageManager": {
-      "name": "npm",
-      "version": "12.2.1",
-      "onFail": "warn"
-    }
   },
   "icon": "logo.png",
   "sponsor": {
