@@ -1,17 +1,50 @@
 # @uni-helper/uni-app-schemas-vscode
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/uni-helper/uni-app-schemas-vscode@main/logo.png" alt="logo" width="256" height="256" />
+  <img
+    src="https://cdn.jsdelivr.net/gh/uni-helper/uni-app-schemas-vscode@main/logo.png"
+    alt="logo"
+    width="256"
+    height="256"
+  >
 </p>
 
 <p align="center">
-  <a href="https://github.com/uni-helper/uni-app-schemas-vscode/blob/main/LICENSE"><img src="https://img.shields.io/github/license/uni-helper/uni-app-schemas-vscode?labelColor=005947&color=eee&style=for-the-badge" alt="License"></a>
-  <a href="https://github.com/uni-helper/uni-app-schemas-vscode/stargazers"><img src="https://img.shields.io/github/stars/uni-helper/uni-app-schemas-vscode?labelColor=005947&color=eee&style=for-the-badge" alt="GitHub Stars"></a>
-  <a href="https://marketplace.visualstudio.com/items?itemName=uni-helper.uni-app-schemas-vscode"><img src="https://vsmarketplacebadges.dev/version-short/uni-helper.uni-app-schemas-vscode.svg?labelColor=005947&color=eee&style=for-the-badge" alt="VS Marketplace Version"></a>
-  <a href="https://marketplace.visualstudio.com/items?itemName=uni-helper.uni-app-schemas-vscode"><img src="https://vsmarketplacebadges.dev/downloads-short/uni-helper.uni-app-schemas-vscode.svg?labelColor=005947&color=eee&style=for-the-badge" alt="VS Marketplace Downloads"></a>
+  <a
+    href="https://github.com/uni-helper/uni-app-schemas-vscode/blob/main/LICENSE"
+    ><img
+      src="https://img.shields.io/github/license/uni-helper/uni-app-schemas-vscode?labelColor=005947&color=eee&style=for-the-badge"
+      alt="License"
+    ></a
+  >
+  <a href="https://github.com/uni-helper/uni-app-schemas-vscode/stargazers"
+    ><img
+      src="https://img.shields.io/github/stars/uni-helper/uni-app-schemas-vscode?labelColor=005947&color=eee&style=for-the-badge"
+      alt="GitHub Stars"
+    ></a
+  >
+  <a
+    href="https://marketplace.visualstudio.com/items?itemName=uni-helper.uni-app-schemas-vscode"
+    ><img
+      src="https://vsmarketplacebadges.dev/version-short/uni-helper.uni-app-schemas-vscode.svg?labelColor=005947&color=eee&style=for-the-badge"
+      alt="VS Marketplace Version"
+    ></a
+  >
+  <a
+    href="https://marketplace.visualstudio.com/items?itemName=uni-helper.uni-app-schemas-vscode"
+    ><img
+      src="https://vsmarketplacebadges.dev/downloads-short/uni-helper.uni-app-schemas-vscode.svg?labelColor=005947&color=eee&style=for-the-badge"
+      alt="VS Marketplace Downloads"
+    ></a
+  >
 </p>
 <p align="center">
-  <a href="https://github.com/ModyQyW"><img src="https://img.shields.io/badge/Author%20%26%20Maintainer-ModyQyW-blue?style=for-the-badge" alt="Author & Maintainer"></a>
+  <a href="https://github.com/ModyQyW"
+    ><img
+      src="https://img.shields.io/badge/Author%20%26%20Maintainer-ModyQyW-blue?style=for-the-badge"
+      alt="Author & Maintainer"
+    ></a
+  >
 </p>
 
 为 [uni-app](https://uniapp.dcloud.net.cn/) 项目提供 `androidPrivacy.json`、`manifest.json` 和 `pages.json` 的 JSON Schema 校验。
@@ -24,7 +57,7 @@
 
 ## 插件特性
 
-校验 `uni-app` 中的 `androidPrivacy.json`、`pages.json` 和 `manifest.json` 格式。
+校验 `uni-app` 和 `uni-app x` 中的 `androidPrivacy.json`、`pages.json` 和 `manifest.json` 格式。`manifest.json` 校验包含 `uni-app-x` 节点和蒸汽模式配置。
 
 **插件和官方文档的冲突之处，请以官方文档为准。**
 

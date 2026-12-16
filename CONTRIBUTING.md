@@ -59,6 +59,7 @@ npm run build   # 确认 schema 可以正常生成
 2. 基于 `main` 创建功能分支：`feat/xxx`、`fix/xxx`、`docs/xxx` 等。
 3. 保持提交信息清晰，可采用 [Conventional Commits](https://www.conventionalcommits.org/) 格式（如 `fix: 修正 androidPrivacy.json 的字段描述`）。
 4. 提交前执行：
+
    ```bash
    npm run check
    npm run build

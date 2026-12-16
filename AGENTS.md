@@ -22,13 +22,13 @@ CI (`.github/workflows/ci.yml`) runs `vpr check` and `vpr build` via `voidzero-d
 
 ## Architecture
 
-| File | Provenance | Role |
-|---|---|---|
-| `schemas/manifest.json` | generated — copied from the `@uni-helper/manifest-json-schema` devDep at build | current `manifest.json` schema (sourced from `@uni-helper/vite-plugin-uni-manifest` types) |
-| `schemas/pages.json` | generated — copied from the `@uni-helper/pages-json-schema` devDep at build | current `pages.json` schema (sourced from `@uni-helper/vite-plugin-uni-pages` types) |
-| `schemas/androidPrivacy.json` | hand-maintained in this repo | `androidPrivacy.json` schema |
-| `schemas/manifest_legacy.json` | hand-maintained | pre-0.9.0 `manifest.json` schema, deprecated |
-| `schemas/pages_legacy.json` | hand-maintained | pre-0.9.0 `pages.json` schema, deprecated |
+| File                           | Provenance                                                                     | Role                                                                                                                         |
+| ------------------------------ | ------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------- |
+| `schemas/manifest.json`        | generated — copied from the `@uni-helper/manifest-json-schema` devDep at build | current `manifest.json` schema, including the `uni-app-x` config (sourced from `@uni-helper/vite-plugin-uni-manifest` types) |
+| `schemas/pages.json`           | generated — copied from the `@uni-helper/pages-json-schema` devDep at build    | current `pages.json` schema (sourced from `@uni-helper/vite-plugin-uni-pages` types)                                         |
+| `schemas/androidPrivacy.json`  | hand-maintained in this repo                                                   | `androidPrivacy.json` schema                                                                                                 |
+| `schemas/manifest_legacy.json` | hand-maintained                                                                | pre-0.9.0 `manifest.json` schema, deprecated                                                                                 |
+| `schemas/pages_legacy.json`    | hand-maintained                                                                | pre-0.9.0 `pages.json` schema, deprecated                                                                                    |
 
 ### Behavior notes
 
